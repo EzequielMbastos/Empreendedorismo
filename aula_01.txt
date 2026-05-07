@@ -1,0 +1,28 @@
+auto avalicação
+
+iniciativa = 4
+organizacao = 3
+comunicacao = 3
+colaboracao = 4
+resiliencia = 5
+adptabilidade = 5
+pensamento critico = 5
+
+ponto forte = resiliencia = 5
+ponto fraco = organizacao = 3 : sugestão sacrificar algo em prol de ter tempo para organizar SICAF-ECAC 
+
+busca de oportunidades = 3
+resolucao de conflito = 4
+tomada de decisao = 4
+lideranca = 4 
+estabelecimento de metas = 3
+planejamento e organizacao = 3
+pesquisa e busca de informações = 5
+uso da rede de contatos = 4
+
+Meta 1 : organizacao
+criar um caderno, ou documento online para organizar minhas metas e atualizar diariamente.
+
+Meta 2 ; comunicacao
+ser mais paciente para ouvir os outros e tambem para explicar as coisas, aprende ingles, ler livros para melhorar a comunicação.
+
